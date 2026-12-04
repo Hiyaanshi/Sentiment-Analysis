@@ -1,0 +1,227 @@
+{
+  "best_model": "Linear SVM",
+  "selection_metric": "validation_macro_f1",
+  "labels": [
+    "Bearish",
+    "Bullish"
+  ],
+  "dataset": "data/processed/tweets_cleaned.csv",
+  "records_used": 6725,
+  "class_distribution": {
+    "Bearish": 2138,
+    "Bullish": 4587
+  },
+  "train_rows": 4304,
+  "validation_rows": 1076,
+  "development_rows": 5380,
+  "test_rows": 1345,
+  "seed": 42,
+  "results": {
+    "Logistic Regression": {
+      "validation_accuracy": 0.8029739776951673,
+      "validation_macro_f1": 0.7731754561111133,
+      "best_params": {
+        "clf__C": 2.0
+      },
+      "accuracy": 0.8,
+      "precision": 0.800638142700863,
+      "recall": 0.8,
+      "f1": 0.8003073466648125,
+      "precision_macro": 0.7694329646286617,
+      "recall_macro": 0.7710942834721104,
+      "macro_f1": 0.7702488428461571,
+      "weighted_f1": 0.8003073466648125,
+      "classification_report": {
+        "Bearish": {
+          "precision": 0.6836027713625866,
+          "recall": 0.6915887850467289,
+          "f1-score": 0.6875725900116144,
+          "support": 428.0
+        },
+        "Bullish": {
+          "precision": 0.8552631578947368,
+          "recall": 0.8505997818974919,
+          "f1-score": 0.8529250956806999,
+          "support": 917.0
+        },
+        "accuracy": 0.8,
+        "macro avg": {
+          "precision": 0.7694329646286617,
+          "recall": 0.7710942834721104,
+          "f1-score": 0.7702488428461571,
+          "support": 1345.0
+        },
+        "weighted avg": {
+          "precision": 0.800638142700863,
+          "recall": 0.8,
+          "f1-score": 0.8003073466648125,
+          "support": 1345.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          296,
+          132
+        ],
+        [
+          137,
+          780
+        ]
+      ],
+      "bearish": {
+        "precision": 0.6836027713625866,
+        "recall": 0.6915887850467289,
+        "f1-score": 0.6875725900116144
+      }
+    },
+    "Multinomial Naive Bayes": {
+      "validation_accuracy": 0.7871747211895911,
+      "validation_macro_f1": 0.7413263319010631,
+      "best_params": {
+        "clf__alpha": 0.1
+      },
+      "accuracy": 0.787360594795539,
+      "precision": 0.7804263048741183,
+      "recall": 0.787360594795539,
+      "f1": 0.7796363137482359,
+      "precision_macro": 0.7619976756807778,
+      "recall_macro": 0.7263157492432659,
+      "macro_f1": 0.7385800807902878,
+      "weighted_f1": 0.7796363137482359,
+      "classification_report": {
+        "Bearish": {
+          "precision": 0.7113095238095238,
+          "recall": 0.5584112149532711,
+          "f1-score": 0.6256544502617801,
+          "support": 428.0
+        },
+        "Bullish": {
+          "precision": 0.8126858275520317,
+          "recall": 0.8942202835332607,
+          "f1-score": 0.8515057113187954,
+          "support": 917.0
+        },
+        "accuracy": 0.787360594795539,
+        "macro avg": {
+          "precision": 0.7619976756807778,
+          "recall": 0.7263157492432659,
+          "f1-score": 0.7385800807902878,
+          "support": 1345.0
+        },
+        "weighted avg": {
+          "precision": 0.7804263048741183,
+          "recall": 0.787360594795539,
+          "f1-score": 0.7796363137482359,
+          "support": 1345.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          239,
+          189
+        ],
+        [
+          97,
+          820
+        ]
+      ],
+      "bearish": {
+        "precision": 0.7113095238095238,
+        "recall": 0.5584112149532711,
+        "f1-score": 0.6256544502617801
+      }
+    },
+    "Linear SVM": {
+      "validation_accuracy": 0.8085501858736059,
+      "validation_macro_f1": 0.7771315958815959,
+      "best_params": {
+        "clf__C": 0.5
+      },
+      "accuracy": 0.7992565055762082,
+      "precision": 0.7968040508953383,
+      "recall": 0.7992565055762082,
+      "f1": 0.797798560920524,
+      "precision_macro": 0.7695483613738544,
+      "recall_macro": 0.761827474801007,
+      "macro_f1": 0.7653924274373605,
+      "weighted_f1": 0.797798560920524,
+      "classification_report": {
+        "Bearish": {
+          "precision": 0.6945812807881774,
+          "recall": 0.6588785046728972,
+          "f1-score": 0.6762589928057554,
+          "support": 428.0
+        },
+        "Bullish": {
+          "precision": 0.8445154419595314,
+          "recall": 0.8647764449291166,
+          "f1-score": 0.8545258620689655,
+          "support": 917.0
+        },
+        "accuracy": 0.7992565055762082,
+        "macro avg": {
+          "precision": 0.7695483613738544,
+          "recall": 0.761827474801007,
+          "f1-score": 0.7653924274373605,
+          "support": 1345.0
+        },
+        "weighted avg": {
+          "precision": 0.7968040508953383,
+          "recall": 0.7992565055762082,
+          "f1-score": 0.797798560920524,
+          "support": 1345.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          282,
+          146
+        ],
+        [
+          124,
+          793
+        ]
+      ],
+      "bearish": {
+        "precision": 0.6945812807881774,
+        "recall": 0.6588785046728972,
+        "f1-score": 0.6762589928057554
+      }
+    }
+  },
+  "comparison_to_previous": {
+    "previous_model": "Linear SVM",
+    "new_model": "Linear SVM",
+    "previous_metrics": {
+      "accuracy": 0.7992565055762082,
+      "precision_macro": 0.7695483613738544,
+      "recall_macro": 0.761827474801007,
+      "macro_f1": 0.7653924274373605,
+      "weighted_f1": 0.797798560920524,
+      "bearish_precision": 0.6945812807881774,
+      "bearish_recall": 0.6588785046728972,
+      "bearish_f1": 0.6762589928057554
+    },
+    "new_metrics": {
+      "accuracy": 0.7992565055762082,
+      "precision_macro": 0.7695483613738544,
+      "recall_macro": 0.761827474801007,
+      "macro_f1": 0.7653924274373605,
+      "weighted_f1": 0.797798560920524,
+      "bearish_precision": 0.6945812807881774,
+      "bearish_recall": 0.6588785046728972,
+      "bearish_f1": 0.6762589928057554
+    },
+    "change": {
+      "accuracy": 0.0,
+      "precision_macro": 0.0,
+      "recall_macro": 0.0,
+      "macro_f1": 0.0,
+      "weighted_f1": 0.0,
+      "bearish_precision": 0.0,
+      "bearish_recall": 0.0,
+      "bearish_f1": 0.0
+    },
+    "note": "Previous metrics used the earlier training run and its split; compare as a directional reference."
+  }
+}

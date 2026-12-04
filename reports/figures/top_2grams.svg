@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="625" viewBox="0 0 900 625">
+<rect width="100%" height="100%" fill="#0d1522"/>
+<text x="28" y="34" fill="#e8eff9" font-family="Arial" font-size="19" font-weight="bold">Most frequent bigrams</text>
+<text x="25" y="84" fill="#a9b8cd" font-family="Arial" font-size="11" >$nifty50 nse</text>
+<rect x="270" y="70" width="500.0" height="16" rx="4" fill="#4389ef"/>
+<text x="778.0" y="83" fill="#d7e3f4" font-family="Arial" font-size="10" >2216</text>
+<text x="25" y="111" fill="#a9b8cd" font-family="Arial" font-size="11" >$reliance nse</text>
+<rect x="270" y="97" width="203.5" height="16" rx="4" fill="#4389ef"/>
+<text x="481.5198555956679" y="110" fill="#d7e3f4" font-family="Arial" font-size="10" >902</text>
+<text x="25" y="138" fill="#a9b8cd" font-family="Arial" font-size="11" >$tcs nse</text>
+<rect x="270" y="124" width="187.3" height="16" rx="4" fill="#4389ef"/>
+<text x="465.27436823104694" y="137" fill="#d7e3f4" font-family="Arial" font-size="10" >830</text>
+<text x="25" y="165" fill="#a9b8cd" font-family="Arial" font-size="11" >in the</text>
+<rect x="270" y="151" width="183.4" height="16" rx="4" fill="#4389ef"/>
+<text x="461.4386281588448" y="164" fill="#d7e3f4" font-family="Arial" font-size="10" >813</text>
+<text x="25" y="192" fill="#a9b8cd" font-family="Arial" font-size="11" >$niftybank nse</text>
+<rect x="270" y="178" width="181.4" height="16" rx="4" fill="#4389ef"/>
+<text x="459.40794223826714" y="191" fill="#d7e3f4" font-family="Arial" font-size="10" >804</text>
+<text x="25" y="219" fill="#a9b8cd" font-family="Arial" font-size="11" >$infy nse</text>
+<rect x="270" y="205" width="158.4" height="16" rx="4" fill="#4389ef"/>
+<text x="436.39350180505414" y="218" fill="#d7e3f4" font-family="Arial" font-size="10" >702</text>
+<text x="25" y="246" fill="#a9b8cd" font-family="Arial" font-size="11" >$icicibank nse</text>
+<rect x="270" y="232" width="157.7" height="16" rx="4" fill="#4389ef"/>
+<text x="435.71660649819495" y="245" fill="#d7e3f4" font-family="Arial" font-size="10" >699</text>
+<text x="25" y="273" fill="#a9b8cd" font-family="Arial" font-size="11" >the stock</text>
+<rect x="270" y="259" width="155.0" height="16" rx="4" fill="#4389ef"/>
+<text x="433.0090252707581" y="272" fill="#d7e3f4" font-family="Arial" font-size="10" >687</text>
+<text x="25" y="300" fill="#a9b8cd" font-family="Arial" font-size="11" >$wipro nse</text>
+<rect x="270" y="286" width="147.6" height="16" rx="4" fill="#4389ef"/>
+<text x="425.56317689530687" y="299" fill="#d7e3f4" font-family="Arial" font-size="10" >654</text>
+<text x="25" y="327" fill="#a9b8cd" font-family="Arial" font-size="11" >nse bullish</text>
+<rect x="270" y="313" width="118.7" height="16" rx="4" fill="#4389ef"/>
+<text x="396.6823104693141" y="326" fill="#d7e3f4" font-family="Arial" font-size="10" >526</text>
+<text x="25" y="354" fill="#a9b8cd" font-family="Arial" font-size="11" >stock is</text>
+<rect x="270" y="340" width="106.9" height="16" rx="4" fill="#4389ef"/>
+<text x="384.9494584837545" y="353" fill="#d7e3f4" font-family="Arial" font-size="10" >474</text>
+<text x="25" y="381" fill="#a9b8cd" font-family="Arial" font-size="11" >of the</text>
+<rect x="270" y="367" width="93.2" height="16" rx="4" fill="#4389ef"/>
+<text x="371.1859205776173" y="380" fill="#d7e3f4" font-family="Arial" font-size="10" >413</text>
+<text x="25" y="408" fill="#a9b8cd" font-family="Arial" font-size="11" >for the</text>
+<rect x="270" y="394" width="80.6" height="16" rx="4" fill="#4389ef"/>
+<text x="358.5505415162455" y="407" fill="#d7e3f4" font-family="Arial" font-size="10" >357</text>
+<text x="25" y="435" fill="#a9b8cd" font-family="Arial" font-size="11" >$hdfcbank nse</text>
+<rect x="270" y="421" width="80.6" height="16" rx="4" fill="#4389ef"/>
+<text x="358.5505415162455" y="434" fill="#d7e3f4" font-family="Arial" font-size="10" >357</text>
+<text x="25" y="462" fill="#a9b8cd" font-family="Arial" font-size="11" >nse cmp</text>
+<rect x="270" y="448" width="80.1" height="16" rx="4" fill="#4389ef"/>
+<text x="358.09927797833933" y="461" fill="#d7e3f4" font-family="Arial" font-size="10" >355</text>
+<text x="25" y="489" fill="#a9b8cd" font-family="Arial" font-size="11" >on the</text>
+<rect x="270" y="475" width="68.8" height="16" rx="4" fill="#4389ef"/>
+<text x="346.8176895306859" y="488" fill="#d7e3f4" font-family="Arial" font-size="10" >305</text>
+<text x="25" y="516" fill="#a9b8cd" font-family="Arial" font-size="11" >signal line</text>
+<rect x="270" y="502" width="65.2" height="16" rx="4" fill="#4389ef"/>
+<text x="343.20758122743683" y="515" fill="#d7e3f4" font-family="Arial" font-size="10" >289</text>
+<text x="25" y="543" fill="#a9b8cd" font-family="Arial" font-size="11" >will be</text>
+<rect x="270" y="529" width="58.9" height="16" rx="4" fill="#4389ef"/>
+<text x="336.8898916967509" y="542" fill="#d7e3f4" font-family="Arial" font-size="10" >261</text>
+<text x="25" y="570" fill="#a9b8cd" font-family="Arial" font-size="11" >youtube com</text>
+<rect x="270" y="556" width="58.7" height="16" rx="4" fill="#4389ef"/>
+<text x="336.66425992779784" y="569" fill="#d7e3f4" font-family="Arial" font-size="10" >260</text>
+<text x="25" y="597" fill="#a9b8cd" font-family="Arial" font-size="11" >target of</text>
+<rect x="270" y="583" width="57.8" height="16" rx="4" fill="#4389ef"/>
+<text x="335.7617328519856" y="596" fill="#d7e3f4" font-family="Arial" font-size="10" >256</text>
+</svg>

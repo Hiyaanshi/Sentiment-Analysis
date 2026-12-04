@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="100%" height="100%" fill="#0d1522"/>
+<text x="28" y="34" fill="#e8eff9" font-family="Arial" font-size="19" font-weight="bold">Validation Macro F1 · model selection</text>
+<text x="25" y="84" fill="#a9b8cd" font-family="Arial" font-size="11" >Logistic Regression</text>
+<rect x="270" y="70" width="497.5" height="16" rx="4" fill="#617995"/>
+<text x="775.4546526023082" y="83" fill="#d7e3f4" font-family="Arial" font-size="10" >77.3%</text>
+<text x="25" y="111" fill="#a9b8cd" font-family="Arial" font-size="11" >Multinomial Naive Bayes</text>
+<rect x="270" y="97" width="477.0" height="16" rx="4" fill="#617995"/>
+<text x="754.9631911954923" y="110" fill="#d7e3f4" font-family="Arial" font-size="10" >74.1%</text>
+<text x="25" y="138" fill="#a9b8cd" font-family="Arial" font-size="11" >Linear SVM</text>
+<rect x="270" y="124" width="500.0" height="16" rx="4" fill="#53a0ff"/>
+<text x="778.0" y="137" fill="#d7e3f4" font-family="Arial" font-size="10" >77.7%</text>
+</svg>

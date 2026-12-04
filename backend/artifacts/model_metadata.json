@@ -1,0 +1,24 @@
+{
+  "model": "Linear SVM",
+  "source_dataset": "data/processed/tweets_cleaned.csv",
+  "feature_column": "clean_tweet",
+  "target_column": "sentiment",
+  "seed": 42,
+  "split": "stratified 80/20 development/test, then 80/20 training/validation within development",
+  "selection_metric": "validation_macro_f1",
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "lowercase": true
+  },
+  "application_artifact": "sentiment_pipeline.joblib",
+  "model_artifacts": {
+    "Logistic Regression": "logistic_regression.joblib",
+    "Multinomial Naive Bayes": "multinomial_nb.joblib",
+    "Linear SVM": "svm.joblib"
+  },
+  "vectorizer_artifact": "tfidf_vectorizer.joblib"
+}

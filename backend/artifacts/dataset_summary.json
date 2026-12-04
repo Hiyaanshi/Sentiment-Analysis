@@ -1,0 +1,39 @@
+{
+  "source_file": "tweets.csv",
+  "rows_raw": 8379,
+  "rows_after_missing_and_exact_duplicate_removal": 6725,
+  "columns": [
+    "company",
+    "tweet",
+    "sentiment"
+  ],
+  "missing_values": {
+    "company": 0,
+    "tweet": 0,
+    "sentiment": 0
+  },
+  "class_distribution": {
+    "Bullish": 4587,
+    "Bearish": 2138
+  },
+  "company_count": 269,
+  "exact_duplicates_removed": 1654,
+  "leakage_audit": {
+    "bullish": {
+      "rows_containing_token": 4647,
+      "label_counts": {
+        "Bullish": 4577,
+        "Bearish": 70
+      }
+    },
+    "bearish": {
+      "rows_containing_token": 2223,
+      "label_counts": {
+        "Bearish": 2131,
+        "Bullish": 92
+      }
+    }
+  },
+  "split_seed": 42,
+  "note": "Repeated label words are retained because they may reflect authentic dataset content; metrics can therefore be optimistic."
+}

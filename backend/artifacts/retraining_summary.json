@@ -1,0 +1,36 @@
+{
+  "dataset_file": "data/processed/tweets_cleaned.csv",
+  "rows_used": 6725,
+  "class_distribution": {
+    "Bearish": 2138,
+    "Bullish": 4587
+  },
+  "missing_values": {
+    "sentiment": 0,
+    "tweet": 0,
+    "clean_tweet": 0
+  },
+  "exact_duplicate_rows_retained": 27,
+  "explicit_sentiment_word_rows": {
+    "tweet": 0,
+    "clean_tweet": 0
+  },
+  "feature_column": "clean_tweet",
+  "target_column": "sentiment",
+  "columns": [
+    "company",
+    "tweet",
+    "sentiment",
+    "clean_tweet"
+  ],
+  "rows_with_explicit_sentiment_words": {
+    "tweet": 0,
+    "clean_tweet": 0
+  },
+  "split_rows": {
+    "train": 4304,
+    "validation": 1076,
+    "test": 1345
+  },
+  "seed": 42
+}
